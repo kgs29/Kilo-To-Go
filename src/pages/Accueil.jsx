@@ -84,7 +84,7 @@ const Accueil = () => {
     {
       icon: <FaRegClock />,
       title: "Rapidité",
-      description: "Livraison en 2-5 jours selon destination"
+      description: "Livraison entre 2-5 jours selon destination pour l'international"
     },
     {
       icon: <MdReviews />,
@@ -231,14 +231,14 @@ const Accueil = () => {
               <Card className="border-0 shadow-sm">
                 <Card.Body className="p-5">
                   <blockquote className="blockquote mb-0 text-center">
-                    <p className="mb-4 font-italic">"Grâce à KiloToGo, j'ai pu envoyer des médicaments à ma mère en Côte d'Ivoire pour moitié prix. Le système de suivi est génial !"</p>
+                    <p className="mb-4 font-italic">"Grâce à KiloToGo, j'ai pu envoyer des médicaments à ma mère en Côte d'Ivoire à moitié prix. Le système de suivi est génial !"</p>
                     <footer className="blockquote-footer">
                       <FaStar className="text-warning" />
                       <FaStar className="text-warning" />
                       <FaStar className="text-warning" />
                       <FaStar className="text-warning" />
                       <FaStar className="text-warning" />{' '}
-                      <strong>Fatou K.</strong>, utilisatrice depuis 2022
+                      <strong>Fatou K.</strong>, utilisatrice depuis 2025
                     </footer>
                   </blockquote>
                 </Card.Body>

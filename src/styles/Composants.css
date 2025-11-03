@@ -398,3 +398,49 @@
 .btn-primary:hover {
   background-color: #e68a20;
 }
+
+
+
+
+
+
+/* Styles généraux des liens de la barre principale */
+.navbar-main .nav-link {
+  font-family: Tahoma, sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  color: #222 !important;
+  text-transform: none;
+  letter-spacing: 0.3px;
+  transition: color 0.18s ease-in-out;
+}
+
+/* Survol : orange uniquement si le lien N'EST PAS actif */
+.navbar-main .nav-link:not(.active):hover,
+.navbar-main .nav-link:not(.active):focus {
+  color: #2a9dff !important;
+  text-decoration: none;
+}
+
+/* Lien actif (après clic / route correspondante) : bleu */
+.navbar-main .nav-link.active,
+.navbar-main .nav-link:active {
+  color: #2a9dff !important;
+  font-weight: 600;
+}
+
+/* Accessibilité — focus clavier : si actif -> bleu, sinon orange */
+.navbar-main .nav-link:focus {
+  outline: none;
+}
+.navbar-main .nav-link.active:focus {
+  color: #2a9dff !important;
+}
+.navbar-main .nav-link:not(.active):focus-visible {
+  color: #2a9dff !important;
+}
+
+/* Optionnel : léger effet au survol pour lisibilité */
+.navbar-main .nav-link:not(.active):hover {
+  transform: translateY(-1px);
+}

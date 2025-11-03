@@ -1,6 +1,6 @@
 import React from 'react';
 import { Container, Row, Col, ListGroup } from 'react-bootstrap';
-import { FaFacebook, FaTwitter, FaInstagram, FaEnvelope, FaMapMarkerAlt, FaPhone } from 'react-icons/fa';
+import { FaFacebook, FaTwitter, FaInstagram, FaEnvelope, FaMapMarkerAlt, FaPhone, FaWhatsapp } from 'react-icons/fa';
 import { MdOutlinePrivacyTip } from 'react-icons/md';
 import { BsShieldCheck } from 'react-icons/bs';
 import '../styles/Composants.css';
@@ -18,9 +18,9 @@ const Footer = () => {
               <p className="footer-slogan">La marketplace des kilos entre particuliers</p>
             </div>
             <div className="footer-contact mt-3">
-              <p><FaMapMarkerAlt className="me-2" /> Paris, France</p>
+              <p><FaMapMarkerAlt className="me-2" /> CAMEROUN,YAOUNDE</p>
               <p><FaEnvelope className="me-2" /> contact@kilotogo.com</p>
-              <p><FaPhone className="me-2" /> +33 1 23 45 67 89</p>
+              <p><FaPhone className="me-2" /> +237 657 386 115/+237 693 401 324/+237 677 255 342 /+237 682 152 095</p>
             </div>
           </Col>
           
@@ -55,6 +55,7 @@ const Footer = () => {
               <a href="#" aria-label="Twitter"><FaTwitter /></a>
               <a href="#" aria-label="Instagram"><FaInstagram /></a>
               <a href="#" aria-label="LinkedIn"><FaEnvelope /></a>
+              <a href="#" aria-label="Whatsapp"><FaWhatsapp /></a>
             </div>
             
             <div className="newsletter">

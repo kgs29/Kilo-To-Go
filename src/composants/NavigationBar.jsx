@@ -137,8 +137,8 @@ const handleLogout = async () => {
                 onClick={closeNavbar}
                 className="nav-link-multiline"
               >
-                <span>Kilos</span>
-                <span>en Vente</span>
+                
+                <span>Acheter les kilos</span>
               </Nav.Link>
               
               <Nav.Link 
@@ -148,8 +148,7 @@ const handleLogout = async () => {
                 onClick={closeNavbar}
                 className="nav-link-multiline"
               >
-                <span>Vendre</span>
-                <span>mes Kilos</span>
+                <span> Vendre mes Kilos</span>
               </Nav.Link>
               
               <Nav.Link 
@@ -158,7 +157,7 @@ const handleLogout = async () => {
                 active={location.pathname === '/conformite'}
                 onClick={closeNavbar}
               >
-                Conformité
+                Termes et Conditions
               </Nav.Link>
 
               <Nav.Link 
@@ -167,7 +166,7 @@ const handleLogout = async () => {
                 active={location.pathname === '/apropos'}
                 onClick={closeNavbar}
               >
-                À propos
+                À propos de Kilo-To-Go
               </Nav.Link>
 
               <Nav.Link 
@@ -176,7 +175,7 @@ const handleLogout = async () => {
                 active={location.pathname === '/contacts'}
                 onClick={closeNavbar}
               >
-                Contacts
+                Contacter nous
               </Nav.Link>
             </Nav>
 
